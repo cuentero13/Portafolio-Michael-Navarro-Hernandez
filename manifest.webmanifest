@@ -1,0 +1,10 @@
+{
+  "name": "Michael Navarro Hernández — El Cuentero",
+  "short_name": "El Cuentero",
+  "description": "Portafolio de Michael Navarro Hernández: narración oral, Festival Internacional Puro Cuento y tours virtuales 360°.",
+  "lang": "es",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111827"
+}
