@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cuentero13.github.io/Portafolio-Michael-Navarro-Hernandez/sitemap.xml
